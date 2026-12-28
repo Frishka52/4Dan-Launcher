@@ -1,0 +1,8 @@
+build/classes/
+build/sources.txt
+build/test-sources.txt
+out/
+*.log
+.DS_Store
+
+*.dpapi
