@@ -1,8 +1,28 @@
-build/classes/
-build/sources.txt
-build/test-sources.txt
+# Сборка
+build/
 out/
-*.log
-.DS_Store
+*.jar
+*.class
 
-*.dpapi
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Логи и временные файлы
+*.log
+*.tmp
+hs_err_pid*.log
+
+# Данные лаунчера (если хранятся рядом с проектом)
+launcher-data/
+accounts.json
+builds.json
+settings.json
+
+# ОС
+.DS_Store
+Thumbs.db
