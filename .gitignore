@@ -1,10 +1,9 @@
-# Сборка
 build/
 out/
+dist/
 *.jar
 *.class
 
-# IDE
 .idea/
 *.iml
 .vscode/
@@ -12,17 +11,14 @@ out/
 .project
 .classpath
 
-# Логи и временные файлы
 *.log
 *.tmp
 hs_err_pid*.log
 
-# Данные лаунчера (если хранятся рядом с проектом)
 launcher-data/
 accounts.json
 builds.json
 settings.json
 
-# ОС
 .DS_Store
 Thumbs.db
