@@ -33,10 +33,6 @@ Ely.by's documentation recommends OAuth 2.0 as the more secure/user-friendly flo
 
 This version implements Vanilla and Fabric. Forge, NeoForge, OptiFine, automatic Java-runtime downloads, Microsoft sign-in, and Modrinth modpack import are not included. Minecraft versions declare their Java requirement; the launcher checks the selected Java executable and reports when it is too old. Select a compatible Java executable in Settings when your system default is unsuitable.
 
-### Discord
-
-Create a Discord application and copy its Application ID into the `DISCORD\_APPLICATION\_ID` constant near the top of `src/com/fourdan/launcher/LauncherFrame.java`. Replace `PASTE\_YOUR\_DISCORD\_APPLICATION\_ID\_HERE` with the numeric ID, keep the quotation marks, rebuild the JAR, and enable Discord in Settings. Rich Presence will only appear while the Discord desktop app is running and local IPC is available.
-
 ## Data folders
 
 * Launcher data/configuration: `%APPDATA%\\4DanLauncher` on Windows, `\~/Library/Application Support/4DanLauncher` on macOS, and `\~/.local/share/4dan-launcher` on Linux.
