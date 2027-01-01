@@ -195,7 +195,7 @@ MIT License
 
 
 
-Copyright (c) 2026 Frishka
+Copyright (c) 2027 Frishka
 
 
 
